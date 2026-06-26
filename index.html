@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="洪健洲的個人電子名片，包含自我介紹、興趣、作品亮點與聯絡資訊。">
+  <title>洪健洲 | 個人電子名片</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="回到首頁">
+      <span class="brand-mark">H</span>
+      <span data-i18n="brand">洪健洲</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於我</a>
+      <a href="#highlights" data-i18n="navHighlights">亮點</a>
+      <a href="#contact" data-i18n="navContact">聯絡我</a>
+    </nav>
+
+    <div class="header-actions" aria-label="偏好設定">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun-icon" aria-hidden="true"></span>
+      </button>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">個人電子名片</p>
+        <h1 data-i18n="heroTitle">洪健洲</h1>
+        <p class="hero-intro" data-i18n="heroIntro">性格外向，歡迎找我聊天。</p>
+        <p class="hero-note" data-i18n="heroNote">The one who saw this page was gay</p>
+
+        <div class="interest-row" aria-label="興趣">
+          <span data-i18n="interestBaseball">棒球</span>
+          <span data-i18n="interestVolleyball">排球</span>
+          <span data-i18n="interestSoccer">足球</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="primary-action" href="#contact" data-i18n="contactAction">聯絡我</a>
+          <a class="secondary-action" href="#about" data-i18n="learnAction">認識更多</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="洪健洲的風格化個人視覺">
+        <div class="profile-card">
+          <div class="portrait-wrap">
+            <div class="portrait" role="img" aria-label="天空藍風格的帥氣個人頭像">
+              <div class="hair"></div>
+              <div class="face">
+                <span class="eye left"></span>
+                <span class="eye right"></span>
+                <span class="smile"></span>
+              </div>
+              <div class="jacket"></div>
+            </div>
+          </div>
+          <div class="floating-stat stat-one">
+            <strong>3</strong>
+            <span data-i18n="sportsLabel">熱愛運動</span>
+          </div>
+          <div class="floating-stat stat-two">
+            <strong>10m</strong>
+            <span data-i18n="buildLabel">完成名片</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-strip section-shell" aria-label="快速資訊">
+      <article>
+        <span data-i18n="quickRoleLabel">身份</span>
+        <strong data-i18n="quickRole">開朗的數位探索者</strong>
+      </article>
+      <article>
+        <span data-i18n="quickCityLabel">城市</span>
+        <strong data-i18n="quickCity">台中 / 台北皆可出沒</strong>
+      </article>
+      <article>
+        <span data-i18n="quickVibeLabel">個性</span>
+        <strong data-i18n="quickVibe">好聊、愛笑、行動派</strong>
+      </article>
+    </section>
+
+    <section class="about section-shell" id="about">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+      </div>
+      <div class="about-grid">
+        <article class="story-panel">
+          <p data-i18n="aboutText">
+            我花了十分鐘完成這個名片。雖然速度很快，但我相信好印象可以從清楚的自我介紹開始。
+          </p>
+          <p data-i18n="aboutMore">
+            平常喜歡用運動認識新朋友，也喜歡研究 AI 工具、拍生活短片、整理有趣的點子。我的目標是把每次聊天都變成下一個好玩的開始。
+          </p>
+        </article>
+
+        <div class="timeline">
+          <article>
+            <span>01</span>
+            <div>
+              <h3 data-i18n="timelineOneTitle">快速上手</h3>
+              <p data-i18n="timelineOneText">遇到新工具會先動手玩，再把流程整理成簡單筆記。</p>
+            </div>
+          </article>
+          <article>
+            <span>02</span>
+            <div>
+              <h3 data-i18n="timelineTwoTitle">團隊感強</h3>
+              <p data-i18n="timelineTwoText">在球場上學會溝通，也把這份默契帶進生活與專案。</p>
+            </div>
+          </article>
+          <article>
+            <span>03</span>
+            <div>
+              <h3 data-i18n="timelineThreeTitle">保持好奇</h3>
+              <p data-i18n="timelineThreeText">喜歡把普通日常做得更有質感，從版面、照片到一句話介紹都想試試看。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights section-shell" id="highlights">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="highlightEyebrow">Highlights</p>
+        <h2 data-i18n="highlightTitle">小小亮點</h2>
+      </div>
+
+      <div class="highlight-grid">
+        <article class="highlight-card">
+          <span class="card-icon">01</span>
+          <h3 data-i18n="cardOneTitle">運動雷達</h3>
+          <p data-i18n="cardOneText">棒球、排球、足球都能聊，週末常出現在球場或轉播聊天室。</p>
+        </article>
+        <article class="highlight-card">
+          <span class="card-icon">02</span>
+          <h3 data-i18n="cardTwoTitle">AI 筆記控</h3>
+          <p data-i18n="cardTwoText">正在練習用 AI 做行程規劃、內容草稿與個人品牌小工具。</p>
+        </article>
+        <article class="highlight-card">
+          <span class="card-icon">03</span>
+          <h3 data-i18n="cardThreeTitle">開場不冷場</h3>
+          <p data-i18n="cardThreeText">擅長把陌生場合變輕鬆，從一句球賽心得就能聊到宵夜清單。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section-shell" id="contact">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">歡迎找我聊天</h2>
+          <p data-i18n="contactText">想聊運動、AI、校園生活或一起打球，都可以傳訊息給我。</p>
+        </div>
+
+        <div class="contact-list">
+          <a href="https://www.instagram.com/hung.ian.811" target="_blank" rel="noreferrer">
+            <span>IG</span>
+            <strong>@hung.ian.811</strong>
+          </a>
+          <a href="mailto:ian.hung@example.com">
+            <span>Email</span>
+            <strong>ian.hung@example.com</strong>
+          </a>
+          <a href="tel:+886912345678">
+            <span data-i18n="phoneLabel">電話</span>
+            <strong>+886 912 345 678</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
